@@ -547,11 +547,7 @@
   "status": "NONE"
  },
  "CRST|ساعة": {
-  "status": "FULL",
-  "avg": 1.025,
-  "first": 1.06,
-  "t1_done": false,
-  "realized": 0.0
+  "status": "WAIT"
  },
  "CRST|يومي": {
   "status": "NONE"
