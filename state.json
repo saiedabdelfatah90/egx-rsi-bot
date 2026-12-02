@@ -547,8 +547,8 @@
   "status": "NONE"
  },
  "CRST|ساعة": {
-  "status": "HALF",
-  "avg": 1.06,
+  "status": "FULL",
+  "avg": 1.025,
   "first": 1.06,
   "t1_done": false,
   "realized": 0.0
@@ -849,7 +849,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-02",
-  "n": 1
+  "n": 2
  },
  "_patterns": {
   "last": {
