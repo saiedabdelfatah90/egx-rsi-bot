@@ -547,7 +547,11 @@
   "status": "NONE"
  },
  "CRST|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 1.06,
+  "first": 1.06,
+  "t1_done": false,
+  "realized": 0.0
  },
  "CRST|يومي": {
   "status": "NONE"
@@ -844,8 +848,8 @@
   "status": "NONE"
  },
  "_buy_seq": {
-  "date": "2026-11-22",
-  "n": 6
+  "date": "2026-12-02",
+  "n": 1
  },
  "_patterns": {
   "last": {
