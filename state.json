@@ -36,7 +36,11 @@
   "status": "NONE"
  },
  "ORAS|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 746.0,
+  "first": 746.0,
+  "t1_done": false,
+  "realized": 0.0
  },
  "ORAS|ساعة": {
   "status": "NONE"
@@ -844,8 +848,8 @@
   "status": "NONE"
  },
  "_buy_seq": {
-  "date": "2026-12-02",
-  "n": 2
+  "date": "2026-12-03",
+  "n": 1
  },
  "_patterns": {
   "last": {
@@ -1662,20 +1666,6 @@
     "b_high": 4.57,
     "c_low": 4.04,
     "a_low": 3.63,
-    "entry_bar": "2026-11-29 08:00:00",
-    "entry_time": "2026-11-29 18:13",
-    "max_bars": 40,
-    "e2": null
-   },
-   "يومي|ORAS|2026-08-03 07:00:00|2026-11-26 08:00:00": {
-    "sym": "ORAS",
-    "tf": "يومي",
-    "entry": 780.02,
-    "stop": 745.569,
-    "target": 993.1,
-    "b_high": 925.0,
-    "c_low": 753.1,
-    "a_low": 685.0,
     "entry_bar": "2026-11-29 08:00:00",
     "entry_time": "2026-11-29 18:13",
     "max_bars": 40,
