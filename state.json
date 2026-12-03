@@ -892,7 +892,7 @@
   }
  },
  "_ma200": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "checked": [
    "AALR",
    "ACGC",
@@ -993,9 +993,9 @@
    }
   ],
   "done": {
-   "ABUK|weekly": "2026-12-02",
-   "ABUK|daily": "2026-12-02",
-   "EGAL|daily": "2026-12-02"
+   "ABUK|weekly": "2026-12-03",
+   "ABUK|daily": "2026-12-03",
+   "EGAL|daily": "2026-12-03"
   }
  },
  "_reversal": {
