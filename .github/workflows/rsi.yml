@@ -32,8 +32,8 @@ jobs:
 
       - name: Install
         run: |
-          pip install pandas requests openpyxl
-          pip install git+https://github.com/rongardF/tvdatafeed.git
+          pip install "pandas<3" requests openpyxl matplotlib websocket-client
+          pip install git+https://github.com/rongardF/tvdatafeed.git || pip install tvdatafeed-enhanced
 
       - name: Run loop
         shell: bash
