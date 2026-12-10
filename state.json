@@ -308,10 +308,18 @@
   "status": "NONE"
  },
  "ARCC|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 63.0,
+  "first": 63.0,
+  "t1_done": false,
+  "realized": 0.0
  },
  "ARCC|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 63.0,
+  "first": 63.0,
+  "t1_done": false,
+  "realized": 0.0
  },
  "ARCC|يومي": {
   "status": "NONE"
@@ -852,12 +860,12 @@
   "status": "NONE"
  },
  "_buy_seq": {
-  "date": "2026-12-03",
+  "date": "2026-12-10",
   "n": 2
  },
  "_patterns": {
   "last": {
-   "15 دقيقة": 1796890000.3003724,
+   "15 دقيقة": 1796891087.1388736,
    "ساعة": 1796890000.3003724
   },
   "alerted": {
