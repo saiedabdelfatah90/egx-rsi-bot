@@ -206,7 +206,11 @@
   "status": "NONE"
  },
  "CPCI|يومي": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 504.0,
+  "first": 504.0,
+  "t1_done": false,
+  "realized": 0.0
  },
  "SIPC|15 دقيقة": {
   "status": "NONE"
@@ -666,7 +670,11 @@
   "status": "NONE"
  },
  "LCSW|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 34.75,
+  "first": 34.75,
+  "t1_done": false,
+  "realized": 0.0
  },
  "LCSW|يومي": {
   "status": "NONE"
@@ -746,7 +754,11 @@
   "status": "NONE"
  },
  "SCEM|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 88.45,
+  "first": 88.45,
+  "t1_done": false,
+  "realized": 0.0
  },
  "SCEM|يومي": {
   "status": "NONE"
@@ -797,10 +809,18 @@
   "status": "NONE"
  },
  "DGTZ|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 1.7,
+  "first": 1.7,
+  "t1_done": false,
+  "realized": 0.0
  },
  "DGTZ|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 1.7,
+  "first": 1.7,
+  "t1_done": false,
+  "realized": 0.0
  },
  "DGTZ|يومي": {
   "status": "NONE"
@@ -860,8 +880,8 @@
   "status": "NONE"
  },
  "_buy_seq": {
-  "date": "2026-12-10",
-  "n": 2
+  "date": "2026-12-14",
+  "n": 5
  },
  "_patterns": {
   "last": {
@@ -1378,20 +1398,6 @@
     "max_bars": 40,
     "e2": null
    },
-   "يومي|LCSW|2026-10-25 07:00:00|2026-11-22 08:00:00": {
-    "sym": "LCSW",
-    "tf": "يومي",
-    "entry": 40.44,
-    "stop": 36.6399,
-    "target": 51.4,
-    "b_high": 42.39,
-    "c_low": 37.01,
-    "a_low": 28.0,
-    "entry_bar": "2026-11-23 08:00:00",
-    "entry_time": "2026-11-23 21:14",
-    "max_bars": 40,
-    "e2": 42.39
-   },
    "يومي|OLFI|2026-10-26 07:00:00|2026-11-22 08:00:00": {
     "sym": "OLFI",
     "tf": "يومي",
@@ -1401,20 +1407,6 @@
     "b_high": 21.24,
     "c_low": 19.5,
     "a_low": 17.86,
-    "entry_bar": "2026-11-23 08:00:00",
-    "entry_time": "2026-11-23 21:14",
-    "max_bars": 40,
-    "e2": null
-   },
-   "يومي|ISPH|2026-11-03 08:00:00|2026-11-22 08:00:00": {
-    "sym": "ISPH",
-    "tf": "يومي",
-    "entry": 10.17,
-    "stop": 9.603,
-    "target": 11.4,
-    "b_high": 10.72,
-    "c_low": 9.7,
-    "a_low": 9.02,
     "entry_bar": "2026-11-23 08:00:00",
     "entry_time": "2026-11-23 21:14",
     "max_bars": 40,
@@ -1515,20 +1507,6 @@
     "a_low": 0.18,
     "entry_bar": "2026-11-26 08:00:00",
     "entry_time": "2026-11-26 19:44",
-    "max_bars": 40,
-    "e2": null
-   },
-   "يومي|MPCI|2026-10-26 07:00:00|2026-11-26 08:00:00": {
-    "sym": "MPCI",
-    "tf": "يومي",
-    "entry": 317.0,
-    "stop": 307.89,
-    "target": 456.28,
-    "b_high": 383.88,
-    "c_low": 311.0,
-    "a_low": 238.6,
-    "entry_bar": "2026-11-29 08:00:00",
-    "entry_time": "2026-11-29 18:13",
     "max_bars": 40,
     "e2": null
    },
