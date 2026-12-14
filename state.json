@@ -232,7 +232,11 @@
   "status": "NONE"
  },
  "SIPC|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 4.15,
+  "first": 4.15,
+  "t1_done": false,
+  "realized": 0.0
  },
  "SIPC|يومي": {
   "status": "NONE"
@@ -711,18 +715,14 @@
   "status": "NONE"
  },
  "LCSW|15 دقيقة": {
-  "status": "HALF",
-  "avg": 34.05,
+  "status": "FULL",
+  "avg": 33.125,
   "first": 34.05,
   "t1_done": false,
   "realized": 0.0
  },
  "LCSW|ساعة": {
-  "status": "FULL",
-  "avg": 33.85,
-  "first": 34.75,
-  "t1_done": false,
-  "realized": 0.0
+  "status": "WAIT"
  },
  "LCSW|يومي": {
   "status": "NONE"
@@ -941,11 +941,11 @@
  },
  "_buy_seq": {
   "date": "2026-12-14",
-  "n": 23
+  "n": 25
  },
  "_patterns": {
   "last": {
-   "15 دقيقة": 1797243692.728655,
+   "15 دقيقة": 1797244897.4136393,
    "ساعة": 1797242399.2678318
   },
   "alerted": {
