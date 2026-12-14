@@ -921,7 +921,11 @@
   "realized": 0.0
  },
  "MPCI|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 298.07,
+  "first": 298.07,
+  "t1_done": false,
+  "realized": 0.0
  },
  "MPCI|يومي": {
   "status": "NONE"
@@ -937,7 +941,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-14",
-  "n": 19
+  "n": 20
  },
  "_patterns": {
   "last": {
