@@ -242,7 +242,11 @@
   "status": "NONE"
  },
  "NIPH|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 226.0,
+  "first": 226.0,
+  "t1_done": false,
+  "realized": 0.0
  },
  "NIPH|يومي": {
   "status": "NONE"
@@ -278,7 +282,11 @@
   "status": "NONE"
  },
  "BONY|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 3.84,
+  "first": 3.84,
+  "t1_done": false,
+  "realized": 0.0
  },
  "BONY|يومي": {
   "status": "NONE"
@@ -554,10 +562,18 @@
   "status": "NONE"
  },
  "BIOC|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 314.97,
+  "first": 314.97,
+  "t1_done": false,
+  "realized": 0.0
  },
  "BIOC|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 314.97,
+  "first": 314.97,
+  "t1_done": false,
+  "realized": 0.0
  },
  "BIOC|يومي": {
   "status": "NONE"
@@ -615,7 +631,11 @@
   "status": "NONE"
  },
  "CLHO|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 12.72,
+  "first": 12.72,
+  "t1_done": false,
+  "realized": 0.0
  },
  "CLHO|يومي": {
   "status": "NONE"
@@ -675,7 +695,11 @@
   "status": "NONE"
  },
  "LCSW|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 34.05,
+  "first": 34.05,
+  "t1_done": false,
+  "realized": 0.0
  },
  "LCSW|ساعة": {
   "status": "HALF",
@@ -897,7 +921,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-14",
-  "n": 9
+  "n": 15
  },
  "_patterns": {
   "last": {
@@ -1330,20 +1354,6 @@
     "max_bars": 40,
     "e2": null
    },
-   "يومي|MCRO|2026-10-25 07:00:00|2026-11-22 08:00:00": {
-    "sym": "MCRO",
-    "tf": "يومي",
-    "entry": 1.29,
-    "stop": 1.2078,
-    "target": 1.63,
-    "b_high": 1.48,
-    "c_low": 1.22,
-    "a_low": 1.07,
-    "entry_bar": "2026-11-23 08:00:00",
-    "entry_time": "2026-11-23 21:14",
-    "max_bars": 40,
-    "e2": null
-   },
    "يومي|EFIC|2026-10-25 07:00:00|2026-11-22 08:00:00": {
     "sym": "EFIC",
     "tf": "يومي",
@@ -1563,20 +1573,6 @@
     "b_high": 61.68,
     "c_low": 48.01,
     "a_low": 43.0,
-    "entry_bar": "2026-11-29 08:00:00",
-    "entry_time": "2026-11-29 18:13",
-    "max_bars": 40,
-    "e2": null
-   },
-   "يومي|EGAL|2026-10-19 07:00:00|2026-11-26 08:00:00": {
-    "sym": "EGAL",
-    "tf": "يومي",
-    "entry": 299.5,
-    "stop": 282.4668,
-    "target": 344.32,
-    "b_high": 334.0,
-    "c_low": 285.32,
-    "a_low": 275.0,
     "entry_bar": "2026-11-29 08:00:00",
     "entry_time": "2026-11-29 18:13",
     "max_bars": 40,
