@@ -18,10 +18,18 @@
   "status": "NONE"
  },
  "SWDY|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 110.45,
+  "first": 110.45,
+  "t1_done": false,
+  "realized": 0.0
  },
  "SWDY|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 110.45,
+  "first": 110.45,
+  "t1_done": false,
+  "realized": 0.0
  },
  "SWDY|يومي": {
   "status": "NONE"
@@ -751,7 +759,11 @@
   "status": "NONE"
  },
  "SCEM|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 88.0,
+  "first": 88.0,
+  "t1_done": false,
+  "realized": 0.0
  },
  "SCEM|ساعة": {
   "status": "HALF",
@@ -862,7 +874,11 @@
   "status": "NONE"
  },
  "MPCI|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 301.99,
+  "first": 301.99,
+  "t1_done": false,
+  "realized": 0.0
  },
  "MPCI|ساعة": {
   "status": "NONE"
@@ -881,18 +897,20 @@
  },
  "_buy_seq": {
   "date": "2026-12-14",
-  "n": 5
+  "n": 9
  },
  "_patterns": {
   "last": {
-   "15 دقيقة": 1797235269.782468,
+   "15 دقيقة": 1797236204.0992272,
    "ساعة": 1797235269.782468
   },
   "alerted": {
    "15 دقيقة|MPCO|flag|forming|2026-12-13 08:15:00+00:00": 1797235269.782468,
    "15 دقيقة|MTIE|flag|forming|2026-12-13 08:30:00+00:00": 1797235269.782468,
    "15 دقيقة|SKPC|flag|forming|2026-12-13 09:15:00+00:00": 1797235269.782468,
-   "15 دقيقة|ISMA|flag|forming|2026-12-13 08:30:00+00:00": 1797235269.782468
+   "15 دقيقة|ISMA|flag|forming|2026-12-13 08:30:00+00:00": 1797235269.782468,
+   "15 دقيقة|MPCO|flag|forming|2026-12-13 08:30:00+00:00": 1797236204.0992272,
+   "15 دقيقة|ISMA|flag|breakout|2026-12-13 08:30:00+00:00": 1797236204.0992272
   }
  },
  "_ma200": {
