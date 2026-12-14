@@ -208,10 +208,18 @@
   "status": "NONE"
  },
  "CPCI|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 490.01,
+  "first": 490.01,
+  "t1_done": false,
+  "realized": 0.0
  },
  "CPCI|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 490.01,
+  "first": 490.01,
+  "t1_done": false,
+  "realized": 0.0
  },
  "CPCI|يومي": {
   "status": "HALF",
@@ -641,10 +649,18 @@
   "status": "NONE"
  },
  "ISPH|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 9.42,
+  "first": 9.42,
+  "t1_done": false,
+  "realized": 0.0
  },
  "ISPH|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 9.42,
+  "first": 9.42,
+  "t1_done": false,
+  "realized": 0.0
  },
  "ISPH|يومي": {
   "status": "NONE"
@@ -921,11 +937,11 @@
  },
  "_buy_seq": {
   "date": "2026-12-14",
-  "n": 15
+  "n": 19
  },
  "_patterns": {
   "last": {
-   "15 دقيقة": 1797236204.0992272,
+   "15 دقيقة": 1797237104.6298828,
    "ساعة": 1797235269.782468
   },
   "alerted": {
@@ -934,7 +950,8 @@
    "15 دقيقة|SKPC|flag|forming|2026-12-13 09:15:00+00:00": 1797235269.782468,
    "15 دقيقة|ISMA|flag|forming|2026-12-13 08:30:00+00:00": 1797235269.782468,
    "15 دقيقة|MPCO|flag|forming|2026-12-13 08:30:00+00:00": 1797236204.0992272,
-   "15 دقيقة|ISMA|flag|breakout|2026-12-13 08:30:00+00:00": 1797236204.0992272
+   "15 دقيقة|ISMA|flag|breakout|2026-12-13 08:30:00+00:00": 1797236204.0992272,
+   "15 دقيقة|MPCO|flag|forming|2026-12-13 08:45:00+00:00": 1797237104.6298828
   }
  },
  "_ma200": {
