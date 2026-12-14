@@ -222,8 +222,8 @@
   "realized": 0.0
  },
  "CPCI|يومي": {
-  "status": "HALF",
-  "avg": 504.0,
+  "status": "FULL",
+  "avg": 490.995,
   "first": 504.0,
   "t1_done": false,
   "realized": 0.0
@@ -806,8 +806,8 @@
   "realized": 0.0
  },
  "SCEM|ساعة": {
-  "status": "HALF",
-  "avg": 88.45,
+  "status": "FULL",
+  "avg": 86.23,
   "first": 88.45,
   "t1_done": false,
   "realized": 0.0
@@ -941,7 +941,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-14",
-  "n": 21
+  "n": 23
  },
  "_patterns": {
   "last": {
