@@ -339,7 +339,7 @@
   "status": "NONE"
  },
  "ARCC|ساعة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "ARCC|يومي": {
   "status": "NONE"
@@ -435,7 +435,11 @@
   "status": "NONE"
  },
  "EGAL|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 266.0,
+  "first": 266.0,
+  "t1_done": false,
+  "realized": 0.0
  },
  "EGAL|ساعة": {
   "status": "HALF",
@@ -639,7 +643,7 @@
   "status": "NONE"
  },
  "CLHO|ساعة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "CLHO|يومي": {
   "status": "NONE"
@@ -810,7 +814,7 @@
   "status": "NONE"
  },
  "SCEM|ساعة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "SCEM|يومي": {
   "status": "NONE"
@@ -941,7 +945,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-15",
-  "n": 19
+  "n": 20
  },
  "_patterns": {
   "last": {
