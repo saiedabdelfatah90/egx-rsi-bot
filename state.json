@@ -332,18 +332,10 @@
   "status": "NONE"
  },
  "ARCC|15 دقيقة": {
-  "status": "FULL",
-  "avg": 61.335,
-  "first": 63.0,
-  "t1_done": false,
-  "realized": 0.0
+  "status": "WAIT"
  },
  "ARCC|ساعة": {
-  "status": "FULL",
-  "avg": 61.335,
-  "first": 63.0,
-  "t1_done": false,
-  "realized": 0.0
+  "status": "WAIT"
  },
  "ARCC|يومي": {
   "status": "NONE"
@@ -442,7 +434,11 @@
   "status": "NONE"
  },
  "EGAL|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 272.3,
+  "first": 272.3,
+  "t1_done": false,
+  "realized": 0.0
  },
  "EGAL|يومي": {
   "status": "NONE"
@@ -639,8 +635,8 @@
   "status": "NONE"
  },
  "CLHO|ساعة": {
-  "status": "HALF",
-  "avg": 12.72,
+  "status": "FULL",
+  "avg": 12.395,
   "first": 12.72,
   "t1_done": false,
   "realized": 0.0
@@ -718,7 +714,11 @@
   "status": "NONE"
  },
  "LCSW|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 31.17,
+  "first": 31.17,
+  "t1_done": false,
+  "realized": 0.0
  },
  "LCSW|يومي": {
   "status": "NONE"
@@ -941,7 +941,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-15",
-  "n": 12
+  "n": 15
  },
  "_patterns": {
   "last": {
