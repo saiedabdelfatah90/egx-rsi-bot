@@ -670,7 +670,11 @@
   "status": "NONE"
  },
  "JUFO|15 دقيقة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 20.0,
+  "first": 20.0,
+  "t1_done": false,
+  "realized": 0.0
  },
  "JUFO|ساعة": {
   "status": "HALF",
@@ -957,7 +961,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-15",
-  "n": 23
+  "n": 24
  },
  "_patterns": {
   "last": {
