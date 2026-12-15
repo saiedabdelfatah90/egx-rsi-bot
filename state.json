@@ -639,11 +639,7 @@
   "status": "NONE"
  },
  "CLHO|ساعة": {
-  "status": "FULL",
-  "avg": 12.395,
-  "first": 12.72,
-  "t1_done": false,
-  "realized": 0.0
+  "status": "WAIT"
  },
  "CLHO|يومي": {
   "status": "NONE"
@@ -744,7 +740,11 @@
   "status": "NONE"
  },
  "SVCE|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 8.07,
+  "first": 8.07,
+  "t1_done": false,
+  "realized": 0.0
  },
  "SVCE|يومي": {
   "status": "NONE"
@@ -937,7 +937,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-15",
-  "n": 16
+  "n": 17
  },
  "_patterns": {
   "last": {
