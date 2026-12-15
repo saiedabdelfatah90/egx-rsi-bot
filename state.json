@@ -673,7 +673,11 @@
   "status": "NONE"
  },
  "JUFO|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 20.29,
+  "first": 20.29,
+  "t1_done": false,
+  "realized": 0.0
  },
  "JUFO|يومي": {
   "status": "NONE"
@@ -709,8 +713,8 @@
   "status": "HALF",
   "avg": 0.312,
   "first": 0.312,
-  "t1_done": false,
-  "realized": 0.0
+  "t1_done": true,
+  "realized": 1.6025641025641042
  },
  "KRDI|ساعة": {
   "status": "HALF",
@@ -953,7 +957,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-15",
-  "n": 22
+  "n": 23
  },
  "_patterns": {
   "last": {
