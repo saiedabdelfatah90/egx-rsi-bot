@@ -227,8 +227,8 @@
   "status": "HALF",
   "avg": 4.15,
   "first": 4.15,
-  "t1_done": false,
-  "realized": 0.0
+  "t1_done": true,
+  "realized": 2.5301204819277103
  },
  "SIPC|يومي": {
   "status": "NONE"
@@ -1096,9 +1096,9 @@
    }
   ],
   "done": {
-   "ABUK|weekly": "2026-12-09",
-   "ABUK|daily": "2026-12-09",
-   "EGAL|daily": "2026-12-09"
+   "ABUK|weekly": "2026-12-15",
+   "ABUK|daily": "2026-12-15",
+   "EGAL|daily": "2026-12-15"
   }
  },
  "_reversal": {
