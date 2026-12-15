@@ -208,18 +208,10 @@
   "status": "NONE"
  },
  "CPCI|15 دقيقة": {
-  "status": "FULL",
-  "avg": 476.005,
-  "first": 490.01,
-  "t1_done": false,
-  "realized": 0.0
+  "status": "WAIT"
  },
  "CPCI|ساعة": {
-  "status": "FULL",
-  "avg": 476.005,
-  "first": 490.01,
-  "t1_done": false,
-  "realized": 0.0
+  "status": "WAIT"
  },
  "CPCI|يومي": {
   "status": "WAIT"
@@ -1090,20 +1082,6 @@
     "entry_time": "2026-11-18 18:26",
     "max_bars": 40,
     "e2": 12.69
-   },
-   "يومي|COSG|2026-10-25 07:00:00|2026-11-17 08:00:00": {
-    "sym": "COSG",
-    "tf": "يومي",
-    "entry": 1.29,
-    "stop": 1.2573,
-    "target": 1.6099999999999999,
-    "b_high": 1.45,
-    "c_low": 1.27,
-    "a_low": 1.11,
-    "entry_bar": "2026-11-18 08:00:00",
-    "entry_time": "2026-11-18 18:26",
-    "max_bars": 40,
-    "e2": 1.45
    },
    "يومي|EPCO|2026-10-25 07:00:00|2026-11-17 08:00:00": {
     "sym": "EPCO",
