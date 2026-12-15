@@ -605,8 +605,8 @@
   "status": "NONE"
  },
  "IFAP|15 دقيقة": {
-  "status": "HALF",
-  "avg": 16.5,
+  "status": "FULL",
+  "avg": 16.05,
   "first": 16.5,
   "t1_done": false,
   "realized": 0.0
@@ -941,7 +941,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-15",
-  "n": 18
+  "n": 19
  },
  "_patterns": {
   "last": {
