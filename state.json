@@ -208,10 +208,10 @@
   "status": "NONE"
  },
  "CPCI|15 دقيقة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "CPCI|ساعة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "CPCI|يومي": {
   "status": "WAIT"
@@ -941,7 +941,7 @@
  },
  "_patterns": {
   "last": {
-   "15 دقيقة": 1797322790.3129017,
+   "15 دقيقة": 1797323638.5508857,
    "ساعة": 1797321796.418532
   },
   "alerted": {
