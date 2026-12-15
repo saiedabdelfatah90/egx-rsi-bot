@@ -332,7 +332,7 @@
   "status": "NONE"
  },
  "ARCC|15 دقيقة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "ARCC|ساعة": {
   "status": "WAIT"
@@ -799,18 +799,10 @@
   "status": "NONE"
  },
  "SCEM|15 دقيقة": {
-  "status": "FULL",
-  "avg": 85.75,
-  "first": 88.0,
-  "t1_done": false,
-  "realized": 0.0
+  "status": "WAIT"
  },
  "SCEM|ساعة": {
-  "status": "FULL",
-  "avg": 86.23,
-  "first": 88.45,
-  "t1_done": false,
-  "realized": 0.0
+  "status": "WAIT"
  },
  "SCEM|يومي": {
   "status": "NONE"
