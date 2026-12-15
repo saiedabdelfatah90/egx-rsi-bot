@@ -44,8 +44,8 @@
   "status": "NONE"
  },
  "ORAS|15 دقيقة": {
-  "status": "HALF",
-  "avg": 746.0,
+  "status": "FULL",
+  "avg": 727.0,
   "first": 746.0,
   "t1_done": false,
   "realized": 0.0
@@ -705,13 +705,17 @@
   "status": "NONE"
  },
  "KRDI|ساعة": {
-  "status": "NONE"
+  "status": "HALF",
+  "avg": 0.316,
+  "first": 0.316,
+  "t1_done": false,
+  "realized": 0.0
  },
  "KRDI|يومي": {
   "status": "NONE"
  },
  "LCSW|15 دقيقة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "LCSW|ساعة": {
   "status": "NONE"
@@ -937,7 +941,7 @@
  },
  "_buy_seq": {
   "date": "2026-12-15",
-  "n": 10
+  "n": 12
  },
  "_patterns": {
   "last": {
