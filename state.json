@@ -825,8 +825,8 @@
   "status": "HALF",
   "avg": 82.0,
   "first": 82.0,
-  "t1_done": false,
-  "realized": 0.0
+  "t1_done": true,
+  "realized": 3.042682926829265
  },
  "SCEM|يومي": {
   "status": "NONE"
