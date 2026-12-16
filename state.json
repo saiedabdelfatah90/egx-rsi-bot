@@ -214,8 +214,8 @@
   "status": "HALF",
   "avg": 445.1,
   "first": 445.1,
-  "t1_done": false,
-  "realized": 0.0
+  "t1_done": true,
+  "realized": 4.145135924511343
  },
  "CPCI|يومي": {
   "status": "NONE"
