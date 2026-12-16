@@ -578,11 +578,7 @@
   "status": "NONE"
  },
  "BIOC|15 دقيقة": {
-  "status": "HALF",
-  "avg": 314.97,
-  "first": 314.97,
-  "t1_done": true,
-  "realized": 1.5922151315998303
+  "status": "WAIT"
  },
  "BIOC|ساعة": {
   "status": "HALF",
