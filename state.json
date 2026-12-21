@@ -426,7 +426,7 @@
   "status": "NONE"
  },
  "RUBX|15 دقيقة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "RUBX|ساعة": {
   "status": "NONE"
@@ -774,7 +774,7 @@
   "status": "NONE"
  },
  "CERA|ساعة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "CERA|يومي": {
   "status": "NONE"
