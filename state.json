@@ -605,7 +605,7 @@
   "status": "NONE"
  },
  "IFAP|15 دقيقة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "IFAP|ساعة": {
   "status": "NONE"
@@ -702,7 +702,7 @@
   "status": "NONE"
  },
  "KRDI|15 دقيقة": {
-  "status": "WAIT"
+  "status": "NONE"
  },
  "KRDI|ساعة": {
   "status": "HALF",
